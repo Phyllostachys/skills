@@ -23,7 +23,7 @@ These apply everywhere; other sections assume them.
 - **Sandbags:** 150, 175, 200 lb (about 68, 79, 91 kg); they feel heavier than the same load on a bar.
 - **Bars:** straight barbell 45 lb; safety squat bar (SSB) 50 lb.
 - **Plates (lb):** 45 bumper x6, 15 bumper x4, 45 iron x2, 25 iron x4, 10 iron x8, 5 iron x2, 2.5 iron x2, fractionals one pair each of 1, 0.75, 0.5, 0.25 (5 lb total). 620 lb in all; max about 665 lb on the straight bar, 670 lb on the SSB. Smallest barbell jump: 0.5 lb total.
-- **Adjustable dumbbell handles (2):** 7 lb each plus two Rogue HG 2.0 collars (~0.43 lb each, 2 in sleeves), so **base per hand = 7.85 lb + plates**. Any plate combination fits, including fractionals.
+- **Adjustable dumbbell handles (2):** 7 lb each plus two Rogue HG 2.0 collars (~0.43 lb each, 2 in sleeves), so **base per hand = 7 lb + plates**. Any plate combination fits, including fractionals.
 - **Shared plates:** the bar, dip belt, dumbbell handles, pinch machine and Grip Globe all draw on the one plate set, and there is only one pair of each fractional. When a session uses several of these, check the plates can be split across them, and prefer loads that do not need the same fractional in two places.
 - **Stations:** dip station, pull-up bar, dip belt.
 - **Bands:** two long loop bands, ratings unknown. Log the user's label (lighter/heavier) and setup (anchor distance, single or doubled) instead of a weight.
@@ -77,7 +77,7 @@ D3 | heavy | ~27 min
 Warm-up: side-to-side squats 1 min, ramp dips BW x5, +25 x3
 A1 Weighted dip | top 1x4 + 2x5 back-off | +45 (BW 190 = 235), back-off +30 (220) | RIR 1 top, 2 back-off | 90 s
 A2 KB row, single-arm | 3x8/side | 32 kg | RIR 2 | paired
-B  Hammer curl | 2x12 | 7.85 + 10 = 17.85 per hand | RIR 2-3 | 60 s
+B  Hammer curl | 2x12 | 7 + 10 = 17 per hand | RIR 2-3 | 60 s
 ```
 
 ### Example microcycle (12 days, shape only)

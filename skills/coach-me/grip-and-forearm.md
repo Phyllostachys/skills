@@ -18,7 +18,7 @@ Brachialis, brachioradialis and biceps strength and endurance for stickhandling;
 - **Progression:** double progression in 10-15. Add the smallest jump that keeps progress moving (0.25-1 lb per handle) after every set hits 15. Add one set per microcycle only as the volume ramp allows, and never add load and a set in the same microcycle.
 
 ## Wrist extension (extensor balance)
-Grippers, pinch and carries are flexor-dominant; stickhandling loads the extensors. Forearm on a bench or thigh, palm down, one dumbbell handle (base 7.85 lb; add plates only when clearly easy), 2 sets of 12-20 slow reps at RIR 3+, 1-2 times per microcycle, one arm at a time, sorer side first. It replaces an accessory. Grip Globe radial deviation and pronation also load this area.
+Grippers, pinch and carries are flexor-dominant; stickhandling loads the extensors. Forearm on a bench or thigh, palm down, one dumbbell handle (base 7 lb; add plates only when clearly easy), 2 sets of 12-20 slow reps at RIR 3+, 1-2 times per microcycle, one arm at a time, sorer side first. It replaces an accessory. Grip Globe radial deviation and pronation also load this area.
 
 ## Pinch machine
 Fixed lever, plate-loaded, full range; takes 25, 30 and 50 mm plates including the fractionals. Edge can dig in on late reps; use a towel or gloves. Hand orientation and lever setting are not tracked.

@@ -9,7 +9,7 @@ Once per microcycle, second in the session with the heaviest hinge (deadlift or 
 | Load | Implement |
 |---|---|
 | Bodyweight | Hands hang free |
-| 7.85-15 lb | One dumbbell handle, plus plates as needed |
+| 7-15 lb | One dumbbell handle, plus plates as needed |
 | 17.6-44.1 lb | Kettlebells in the hands, 8 kg up to 20 kg (one by the horns, or one per hand) |
 | 45 lb and up | Barbell in a Zercher hold (bar in the elbow crease), plates including fractionals |
 
